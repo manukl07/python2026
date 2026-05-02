@@ -1,0 +1,4 @@
+name=input("Enter your Name : ") #Rajesh
+
+print(f"Welcome",name," and How are you?")
+#"Welcome Rajesh and How are you?"
